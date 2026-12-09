@@ -25,18 +25,34 @@ class Player {
         return health;
     }
 
+    public void print() {
+        System.out.println(name + " " + level + " " + health);
+    }
+}
 
     public class Main {
         public static void main(String[] args) {
             Scanner sc = new Scanner(System.in);
             int T = sc.nextInt();
+//
+//            for (int i = 0; i < T; i++) {
+//                String name = sc.next();
+//                int level = sc.nextInt();
+//                int health = sc.nextInt();
+//                Player player = new Player(name, level, health);
+//            }
 
-            for (int i = 0; i < T; i++) {
+            Player[] P = new Player[T];
+            for(int i=0; i<P.length; i++) {
                 String name = sc.next();
                 int level = sc.nextInt();
                 int health = sc.nextInt();
-                Player player = new Player(name, level, health);
+
+                P[i] = new Player(name, level, health);
+            }
+
+            for(int i=0; i<P.length; i++) {
+                P[i].print();
             }
         }
     }
-}

@@ -15,4 +15,8 @@ public class Student {
     public String getName() {
         return name;
     }
+
+    public void print() {
+        System.out.println(num + " " + name);
+    }
 }
